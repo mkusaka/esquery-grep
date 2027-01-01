@@ -48,9 +48,6 @@ jobs:
           registry-url: "https://registry.npmjs.org"
           package-manager-cache: false
 
-      - name: Install npm with trusted publishing support
-        run: npm install -g npm@^11.5.1
-
       - name: Set version from tag
         working-directory: npm
         run: npm version --no-git-tag-version "${GITHUB_REF_NAME#v}"
